@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="docs/memoir.png" alt="Memoir" width="600">
+</p>
+
 # Memoir
 
 Command-line tools and API server for hosting track lists for DJ mixes.
